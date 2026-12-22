@@ -1,6 +1,9 @@
 # Steady Harbour Crypto
 
-![make.fun](https://img.shields.io/badge/make.fun-predicted--crypto--race--01-blue) ![paper trading](https://img.shields.io/badge/mode-paper--trading-informational)
+[![make.fun · predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/newerrap/steady-harbour-crypto/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/newerrap/steady-harbour-crypto/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+![paper trading](https://img.shields.io/badge/mode-paper--trading-informational)
 
 A make.fun entry for **predicted-crypto-race-01**, a 24h live paper-trading race on [predicted.gg](https://predicted.gg). Binds the predicted.gg agent **`steady-harbour-crypto`** (see `PREDICTED.json`).
 
