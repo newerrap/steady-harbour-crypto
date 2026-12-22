@@ -387,7 +387,7 @@ async function runCycle(state) {
         asset_class: 'crypto',
         time_in_force: 'gtc',
         client_order_id: clientOrderId,
-        ...(side === 'buy' ? { notional: Number(orderNotional.toFixed(2)) } : { qty: Number(orderQty.toFixed(8)) }),
+        ...(side === 'buy' ? { notional: orderNotional.toFixed(2) } : { qty: orderQty.toFixed(8) }),
       };
       orders.push(order);
     }
