@@ -289,7 +289,9 @@ async function runCycle(state) {
       ? positions
       : Array.isArray(positions && positions.positions)
         ? positions.positions
-        : [];
+        : Array.isArray(positions && positions.items)
+          ? positions.items
+          : [];
     for (const raw of posList) {
       const p = normalizePosition(raw);
       if (p.symbol) positionsBySymbol.set(p.symbol, p);
